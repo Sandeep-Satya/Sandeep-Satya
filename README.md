@@ -1,8 +1,8 @@
 # Hi there, I'm Sandeep 👋
 
-## 🚀 Aspiring DevOps Engineer | Learning by Building
+## 🚀 Aspiring AWS DevOps Engineer | Learning by Building
 
-I'm a passionate DevOps learner focused on mastering the tools and practices that power modern software delivery. Currently building hands-on projects to strengthen my skills and break into the industry.
+I have hands-on experience with core DevOps tools and AWS services through mini projects covering containerization, infrastructure automation, CI/CD pipelines, and Kubernetes orchestration. I enjoy contributing practically to projects and am eager to apply these skills in a real-world team environment.
 
 ---
 
@@ -26,17 +26,17 @@ I'm a passionate DevOps learner focused on mastering the tools and practices tha
 - ☁️ AWS — EC2, S3, VPC, IAM, and more
 - 🐧 Linux — system administration and shell scripting
 - 🔁 CI/CD — Jenkins pipelines
-- ⚙️ Infrastructure as Code — Terraform & Ansible
-- ☸️ Kubernetes — container orchestration
+- ⚙️ Infrastructure as Code — Terraform 
+
 
 ---
 
 ## 🎯 What I'm Working On
 
 - 🔨 Building real-world DevOps projects to strengthen my portfolio
-- 📖 Completing hands-on courses in Docker, AWS, and Kubernetes
-- 🌐 Deploying multi-service applications using Docker Compose and Kubernetes
-- 🔧 Automating infrastructure with Terraform and Ansible
+- 📖 Completing hands-on courses in Docker, AWS, 
+- 🌐 Deploying multi-service applications using Docker Compose
+- 🔧 Automating infrastructure with Terraform 
 
 ---
 
@@ -55,7 +55,7 @@ I'm a passionate DevOps learner focused on mastering the tools and practices tha
 ## 🎓 Certifications & Courses
 
 > Currently completing structured online training in DevOps tools and practices.
-> Certifications will be added here as completed.
+
 
 ---
 
@@ -70,15 +70,15 @@ I'm a passionate DevOps learner focused on mastering the tools and practices tha
 ## 🤝 Open To
 
 - 💼 Entry-level DevOps / Cloud Engineer roles
-- 🧑‍💻 Junior DevOps internships
+- 🧑‍💻 Junior DevOps and cloud internships
 - 🤝 Collaborating on DevOps or open source projects
 
 ---
 
 ## 📬 Connect With Me
 
-[![LinkedIn](https://www.linkedin.com/in/sandeep-chegondi-/)
-[![GitHub](https://github.com/Sandeep-Satya)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandeep-chegondi-/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sandeep-Satya)
 
 ---
 
